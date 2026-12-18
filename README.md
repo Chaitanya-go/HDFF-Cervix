@@ -38,8 +38,8 @@ All **11 Fold-1 UI `.pth` checkpoints**, precomputed Fold-1 HDFF heads (`app/art
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <your-repo-url>
-cd Cervical-Cancer-HDFF
+git clone https://github.com/Chaitanya-go/HDFF-Cervix.git
+cd HDFF-Cervix
 python -m venv .venv
 ```
 
