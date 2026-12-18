@@ -1,0 +1,92 @@
+[
+  {
+    "id": "dyskeratotic_1",
+    "filename": "113_04.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Dyskeratotic/im_Dyskeratotic/CROPPED/113_04.bmp",
+    "true_5c": "dyskeratotic",
+    "true_3c": "Abnormal",
+    "true_2c": "Abnormal",
+    "fold": 1
+  },
+  {
+    "id": "dyskeratotic_2",
+    "filename": "114_02.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Dyskeratotic/im_Dyskeratotic/CROPPED/114_02.bmp",
+    "true_5c": "dyskeratotic",
+    "true_3c": "Abnormal",
+    "true_2c": "Abnormal",
+    "fold": 1
+  },
+  {
+    "id": "koilocytotic_3",
+    "filename": "120_02.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Koilocytotic/im_Koilocytotic/CROPPED/120_02.bmp",
+    "true_5c": "koilocytotic",
+    "true_3c": "Abnormal",
+    "true_2c": "Abnormal",
+    "fold": 1
+  },
+  {
+    "id": "koilocytotic_4",
+    "filename": "122_03.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Koilocytotic/im_Koilocytotic/CROPPED/122_03.bmp",
+    "true_5c": "koilocytotic",
+    "true_3c": "Abnormal",
+    "true_2c": "Abnormal",
+    "fold": 1
+  },
+  {
+    "id": "metaplastic_5",
+    "filename": "162_01.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Metaplastic/im_Metaplastic/CROPPED/162_01.bmp",
+    "true_5c": "metaplastic",
+    "true_3c": "Benign",
+    "true_2c": "Normal",
+    "fold": 1
+  },
+  {
+    "id": "metaplastic_6",
+    "filename": "166_01.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Metaplastic/im_Metaplastic/CROPPED/166_01.bmp",
+    "true_5c": "metaplastic",
+    "true_3c": "Benign",
+    "true_2c": "Normal",
+    "fold": 1
+  },
+  {
+    "id": "parabasal_7",
+    "filename": "065_02.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Parabasal/im_Parabasal/CROPPED/065_02.bmp",
+    "true_5c": "parabasal",
+    "true_3c": "Normal",
+    "true_2c": "Normal",
+    "fold": 1
+  },
+  {
+    "id": "parabasal_8",
+    "filename": "069_04.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Parabasal/im_Parabasal/CROPPED/069_04.bmp",
+    "true_5c": "parabasal",
+    "true_3c": "Normal",
+    "true_2c": "Normal",
+    "fold": 1
+  },
+  {
+    "id": "superficial-intermediate_9",
+    "filename": "075_05.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/075_05.bmp",
+    "true_5c": "superficial-intermediate",
+    "true_3c": "Normal",
+    "true_2c": "Normal",
+    "fold": 1
+  },
+  {
+    "id": "superficial-intermediate_10",
+    "filename": "082_03.bmp",
+    "rel_path": "Cervical_Cancer_Project/datasets/raw/SIPaKMeD/im_Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/082_03.bmp",
+    "true_5c": "superficial-intermediate",
+    "true_3c": "Normal",
+    "true_2c": "Normal",
+    "fold": 1
+  }
+]
