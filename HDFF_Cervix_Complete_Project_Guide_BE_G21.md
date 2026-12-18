@@ -1,7 +1,7 @@
 # HDFF-Cervix: Complete Everything-Included Project Guide (Zero Black Boxes)
 **Official Title:** Automatic Identification and Classification of Pap Smear Cell Using Hybrid Deep Feature Fusion Approach  
 **College:** Pimpri Chinchwad College of Engineering & Research (PCCOER), Ravet, Pune | **Group:** `BE_G21`  
-**Team Members:** Chaitanya Ramakant Joshi (`BECOA79`), Samarth Jagalpure (`BECOA73`), Shreyas Dalvi (`BECOA74`), Dishank More (`BECOA72`)  
+**Team Members:** Chaitanya Joshi (`BECOA79`), Samarth Jagalpure (`BECOA73`), Shreyas Dalvi (`BECOA74`), Dishank More (`BECOA72`)  
 **Project Guide:** Prof. Trupti Lonkar  
 
 ---

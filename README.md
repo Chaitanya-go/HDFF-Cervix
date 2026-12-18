@@ -78,5 +78,16 @@ Ready-to-test external Wikimedia Commons & unseen Danish Herlev cell images are 
 ├── 02..20_*.ipynb              # Google Colab 5-fold training & HDFF/BPSO experiment notebooks
 ├── results.md                  # Master 5-fold benchmark tables & logs
 ├── project.md                  # Project planning & experimental design document
+├── LICENSE                     # Proprietary copyright notice (All Rights Reserved)
 └── requirements.txt            # Python environment dependencies
 ```
+
+---
+
+## License & Intellectual Property
+
+**All Rights Reserved — Proprietary Academic & Research Software.**  
+Copyright &copy; 2026 **Chaitanya Joshi, Samarth Jagalpure, Shreyas Dalvi, Dishank More &amp; Prof. Trupti Lonkar** (PCCOER, Pune).
+
+* **Govt. of India Software Copyright:** Applied / Pending Registration — **Diary No. `SW-56537/2026-CO`** (`01 Dec 2026`).
+* Public repository access is provided strictly for academic review and portfolio evaluation. Unauthorized copying, redistribution, or commercial use is prohibited without written permission (see [LICENSE](LICENSE)).
